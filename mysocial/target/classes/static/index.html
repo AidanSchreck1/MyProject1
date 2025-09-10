@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Media</title>
+    <link rel="stylesheet" href="indexStyle.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>MySocial</h1>
+            
+            <ul>
+                <li><a href="#">login</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <main>
+        <form class="create-post">
+            <input type="text" id="username" placeholder="Username">
+            <input type="text" id="password" placeholder="Password">
+            <button type="button" onclick="createAccount()">Create Account</button>
+        </form>
+
+        <section id="posts">
+            <!-- Posts will appear here -->
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
