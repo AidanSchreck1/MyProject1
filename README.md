@@ -1,1 +1,1 @@
-Hello, this project is built with SpringBoot API. Java as the backend. HTML, CSS, javascript as the frontend. And I use MariaDB as the database.
+HELLO im Aidan Schreck, This project will be a full-stack website with functional security features. Social media type website that people will hopefully enjoy. It's still in very early development. The only implementation right now is connection from frontend - backend - databse.
