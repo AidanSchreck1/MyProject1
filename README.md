@@ -1,1 +1,1 @@
-HELLO im Aidan Schreck, This project will be a full-stack website with functional security features. Social media type website that people will hopefully enjoy. It's still in very early development. The only implementation right now is connection from frontend - backend - databse.
+HELLO im Aidan Schreck, This project will be a full-stack website with functional security features. It's still in very early development. The only implementation right now is connection from frontend - backend - databse.
